@@ -25,5 +25,5 @@ def parse_json_response(response: str):
             pass
             
     # Return empty dict if all fails
-    print("Failed to parse JSON response completely.")
+    print(f"Failed to parse JSON response completely. Response length: {len(response)} chars. First 300 chars: {response[:300]!r}")
     return {}

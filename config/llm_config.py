@@ -85,7 +85,7 @@ async def generate_response(prompt_or_messages) -> str:
                 model=DEFAULT_MODEL,
                 messages=messages,
                 temperature=0.2,
-                max_tokens=3500
+                max_tokens=int(os.getenv("MAX_OUTPUT_TOKENS", "16384"))
             )
             return response.choices[0].message.content
         except Exception as e:

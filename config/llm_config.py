@@ -18,7 +18,7 @@ except Exception:
 # -----------------------------
 LLM_PROVIDER = os.getenv("LLM_PROVIDER", "groq").lower()
 OLLAMA_BASE_URL = os.getenv("OLLAMA_BASE_URL", "http://localhost:11434/v1")
-DEFAULT_MODEL = os.getenv("DEFAULT_MODEL", "llama-3.3-70b-versatile" if LLM_PROVIDER == "groq" else "llama3:8b")
+DEFAULT_MODEL = os.getenv("DEFAULT_MODEL", "openai/gpt-oss-120b" if LLM_PROVIDER == "groq" else "llama3:8b")
 
 # -----------------------------
 # API Key Rotation (Groq only)
